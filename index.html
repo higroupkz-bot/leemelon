@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>HISTUDY.ME | Videography Course by Lee Melon</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container": "#ededfa",
+                    "outline-variant": "#c4c5d9",
+                    "on-error": "#ffffff",
+                    "on-surface-variant": "#434656",
+                    "on-primary-fixed-variant": "#0033c1",
+                    "primary-fixed-dim": "#b9c3ff",
+                    "tertiary-container": "#be3c00",
+                    "on-surface": "#1a1b24",
+                    "primary-fixed": "#dde1ff",
+                    "surface-variant": "#e2e1ef",
+                    "secondary-fixed": "#e2e2e5",
+                    "on-background": "#1a1b24",
+                    "on-error-container": "#93000a",
+                    "inverse-primary": "#b9c3ff",
+                    "inverse-on-surface": "#f0effd",
+                    "tertiary-fixed": "#ffdbd0",
+                    "secondary": "#5d5e61",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#832700",
+                    "on-secondary-fixed": "#1a1c1e",
+                    "primary": "#2b56fb",
+                    "on-tertiary": "#ffffff",
+                    "tertiary": "#952d00",
+                    "secondary-container": "#e2e2e5",
+                    "tertiary-fixed-dim": "#ffb59d",
+                    "outline": "#747688",
+                    "surface-container-lowest": "#ffffff",
+                    "surface": "#fbf8ff",
+                    "on-tertiary-fixed": "#390c00",
+                    "on-primary-fixed": "#001257",
+                    "on-secondary-container": "#636467",
+                    "on-secondary": "#ffffff",
+                    "surface-container-low": "#f3f2ff",
+                    "on-primary-container": "#e7e8ff",
+                    "on-tertiary-container": "#ffe4dd",
+                    "primary-container": "#2b56fb",
+                    "secondary-fixed-dim": "#c6c6c9",
+                    "error-container": "#ffdad6",
+                    "surface-container-high": "#e8e7f4",
+                    "surface-container-highest": "#e2e1ef",
+                    "surface-dim": "#d9d9e6",
+                    "surface-bright": "#fbf8ff",
+                    "background": "#fbf8ff",
+                    "inverse-surface": "#2e303a",
+                    "on-secondary-fixed-variant": "#454749",
+                    "error": "#ba1a1a",
+                    "surface-tint": "#2b56fb"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tonal-shift-bg-surface-container-low {
+            background-color: #f3f2ff;
+        }
+        .scale-up-1\.02x:hover {
+            transform: scale(1.02);
+        }
+        .logo-clip {
+            object-fit: contain;
+            object-position: 280px 40px; /* Adjusting to focus on the logo part of the screenshot */
+            width: 140px;
+            height: 40px;
+            scale: 2.5;
+        }
+        .logo-container {
+            width: 180px;
+            height: 48px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-slate-950/80 backdrop-blur-xl shadow-sm dark:shadow-none transition-all duration-300">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto w-full">
+<div class="logo-container">
+<img alt="HISTUDY.ME" class="logo-clip" src="https://lh3.googleusercontent.com/aida/ADBb0ugluy2c9KsWGrMxBU8zpUaUaTPobHnUZu9Vu3YHRBVU2ms--geR_DBBA5WGtdnkkEGTkxOfgWErpcMX-CvR9ovN3Kmwggi8xJnsOHnxsDQgPoogC0-Xxcs2PKtaaEgXrf6m634QvzRgx_JbSlLt3JjZoqh2C6EVR5Fxlqr1OZ2NZP9NjzNXFPX3zA5ppaCSZvpxgjlTIK4owxJnHeotB35_LG5LE9uEKUK9CeByJRMAkD2BbizF0GH29W6tkSCAOmOpDqeNdh5WsQ"/>
+</div>
+<div class="hidden md:flex items-center space-gap-8 gap-x-8">
+<a class="font-headline tracking-tight text-sm font-semibold text-slate-600 hover:text-primary transition-all duration-300" href="#curriculum">Программа</a>
+<a class="font-headline tracking-tight text-sm font-semibold text-slate-600 hover:text-primary transition-all duration-300" href="#mentorship">Наставник</a>
+<a class="font-headline tracking-tight text-sm font-semibold text-slate-600 hover:text-primary transition-all duration-300" href="#results">Работы</a>
+<a class="font-headline tracking-tight text-sm font-semibold text-slate-600 hover:text-primary transition-all duration-300" href="#pricing">Тарифы</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="bg-primary hover:bg-primary-container text-on-primary px-6 py-2.5 rounded-full font-headline text-sm font-bold scale-up-1.02x transition-all duration-300">
+                    Записаться
+                </button>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Professional Film Set" class="w-full h-full object-cover" data-alt="cinematic wide shot of a professional film set with high-end cameras, neon blue accent lighting, and atmospheric smoke" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_1lafLccsaxIthx8lSzqLqjNdbiNqxK5xlGkry0GSiegGgvLM-Kg62Dm5IWSrIMNjmJt7XlJy0PGUOypxZozNNFH4wFV2ZKKZRMTeSe9-DfLjO3lGqDYb6XSEWyXWFWPyW5CoqmJiWKMdRx-95n45XdB943sD9x3lE4IIISInttc7fTP-kwCF5ujXuAasBZR3A-00JQ3AQwbNCEXZAPgjCF1e_Pm-bURAzVKSG4U4KRrVU5uHrGJDlf9PfuHERwfRgJm0J1u9DA8"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/80 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-8 w-full">
+<div class="max-w-3xl">
+<span class="inline-block px-4 py-1 bg-primary/10 text-primary rounded-full text-xs font-bold font-headline mb-6 tracking-widest uppercase">1.5 месяца интенсивного обучения</span>
+<h1 class="text-6xl md:text-8xl font-headline font-extrabold tracking-tighter leading-[0.9] mb-8 text-on-surface">
+                    Стань профессиональным <span class="text-primary">видеографом</span>
+</h1>
+<p class="text-xl md:text-2xl text-on-surface-variant font-body mb-10 leading-relaxed max-w-xl">
+                    Освой востребованную профессию с экспертом Lee Melon. Пройди путь от основ до работы с крупными клиентами.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="bg-primary text-on-primary px-10 py-5 rounded-full font-headline font-bold text-lg text-center scale-up-1.02x transition-all shadow-xl shadow-primary/20" href="#pricing">
+                        Записаться на курс
+                    </a>
+<a class="bg-surface-container-lowest text-on-surface border border-outline-variant/30 px-10 py-5 rounded-full font-headline font-bold text-lg text-center scale-up-1.02x transition-all" href="#curriculum">
+                        Программа курса
+                    </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Instructor Section -->
+<section class="py-32 bg-surface" id="mentorship">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="relative">
+<div class="aspect-square bg-surface-container rounded-xl overflow-hidden shadow-2xl">
+<img alt="Lee Melon" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="professional portrait of a creative director Lee Melon with aesthetic lighting and modern studio background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3J-cimr2YYCACr4REpunaVWY12UuL7HvMAQZK2o78JlwcqrLSliPLw4ETF7ce1EoTZCci6inR6ilqV8jW0eZ3gPsd32-hRUgCdyRY7HfWhDNip3zZTYDRtTyikO3AVmGu0vdjqwf2p9vaf7npzDiRTGIzHtS-2jWX9v4tYrayfGMQOIkZOIPGFQBo83AVgwjNuky8r9b4_o392xNTfyI6pMNFHISayjsyibRqgdSMJ46EjtlpbzUlvEZrdEdbhvfvpkLlAbTsUFo"/>
+</div>
+<div class="absolute -bottom-6 -right-6 bg-primary p-8 rounded-xl text-on-primary shadow-2xl max-w-xs">
+<p class="font-headline font-bold text-2xl">@leemelon.jr</p>
+<p class="text-on-primary-container/80 text-sm mt-2">Expert in Storytelling &amp; Cinematic Editing</p>
+</div>
+</div>
+<div>
+<h2 class="text-4xl md:text-5xl font-headline font-extrabold tracking-tight mb-8">О наставнике</h2>
+<p class="text-lg text-on-surface-variant leading-relaxed mb-6 font-body">
+                        Lee Melon — визуальный сторителлер с более чем 10-летним опытом. Его работы отличаются кинематографичностью и глубоким эмоциональным вовлечением. 
+                    </p>
+<p class="text-lg text-on-surface-variant leading-relaxed mb-10 font-body">
+                        В этом курсе он передает не просто технические навыки, а философию "Живого Кадра", которая помогает выделяться среди тысяч контент-мейкеров.
+                    </p>
+<div class="grid grid-cols-2 gap-8">
+<div>
+<p class="text-4xl font-headline font-black text-primary">500+</p>
+<p class="text-xs font-label uppercase tracking-widest text-outline">Проектов</p>
+</div>
+<div>
+<p class="text-4xl font-headline font-black text-primary">1M+</p>
+<p class="text-xs font-label uppercase tracking-widest text-outline">Просмотров</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Problem/Solution (SMD) -->
+<section class="py-32 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-20">
+<h2 class="text-4xl md:text-6xl font-headline font-extrabold tracking-tight mb-4">Твой путь к мастерству</h2>
+<p class="text-on-surface-variant text-lg">Хватит снимать "просто видео", начни создавать искусство.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Problem -->
+<div class="bg-surface-container-lowest p-10 rounded-xl border border-outline-variant/10 shadow-sm">
+<div class="w-12 h-12 bg-error/10 text-error rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined">running_with_errors</span>
+</div>
+<h3 class="text-xl font-headline font-bold mb-4">Проблема</h3>
+<p class="text-on-surface-variant font-body">Топчешься на месте, не понимаешь с чего начать и как монетизировать свои идеи.</p>
+</div>
+<!-- Path -->
+<div class="bg-primary p-10 rounded-xl shadow-2xl relative overflow-hidden group">
+<div class="absolute inset-0 bg-primary-container opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+<div class="relative z-10">
+<div class="w-12 h-12 bg-on-primary/20 text-on-primary rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined">trending_up</span>
+</div>
+<h3 class="text-xl font-headline font-bold mb-4 text-on-primary">Решение</h3>
+<p class="text-on-primary-container/80 font-body">Пошаговая система Lee Melon: от композиции кадра до закрытия чеков на $5,000+.</p>
+</div>
+</div>
+<!-- Result -->
+<div class="bg-surface-container-lowest p-10 rounded-xl border border-outline-variant/10 shadow-sm">
+<div class="w-12 h-12 bg-tertiary/10 text-tertiary rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined">verified</span>
+</div>
+<h3 class="text-xl font-headline font-bold mb-4">Результат</h3>
+<p class="text-on-surface-variant font-body">Уверенность в каждом кадре, сильное портфолио и очередь из лояльных клиентов.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Curriculum -->
+<section class="py-32 bg-surface" id="curriculum">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div class="max-w-2xl">
+<h2 class="text-4xl md:text-6xl font-headline font-extrabold tracking-tight mb-6">Программа обучения</h2>
+<p class="text-on-surface-variant text-lg font-body">4 интенсивных модуля, которые перевернут твое представление о видеопроизводстве.</p>
+</div>
+<div class="bg-surface-container-low px-6 py-4 rounded-xl border border-outline-variant/20">
+<span class="font-headline font-bold text-primary">1.5 месяца погружения</span>
+</div>
+</div>
+<div class="space-y-4">
+<!-- Module 1 -->
+<div class="group bg-surface-container-low hover:bg-surface-container-lowest transition-all duration-300 p-8 md:p-12 rounded-xl flex flex-col md:flex-row gap-8 items-center cursor-default">
+<span class="text-6xl font-headline font-black text-outline/20 group-hover:text-primary/20 transition-colors">01</span>
+<div class="flex-1">
+<h3 class="text-2xl md:text-3xl font-headline font-bold mb-2">Basics: Фундамент</h3>
+<p class="text-on-surface-variant">Настройка камеры, свет, композиция и золотые правила кадра.</p>
+</div>
+<div class="w-full md:w-auto">
+<span class="material-symbols-outlined text-4xl text-outline group-hover:text-primary transition-colors">videocam</span>
+</div>
+</div>
+<!-- Module 2 -->
+<div class="group bg-surface-container-low hover:bg-surface-container-lowest transition-all duration-300 p-8 md:p-12 rounded-xl flex flex-col md:flex-row gap-8 items-center cursor-default">
+<span class="text-6xl font-headline font-black text-outline/20 group-hover:text-primary/20 transition-colors">02</span>
+<div class="flex-1">
+<h3 class="text-2xl md:text-3xl font-headline font-bold mb-2">Storytelling: Искусство истории</h3>
+<p class="text-on-surface-variant">Как заставить зрителя досмотреть до конца и почувствовать эмоцию.</p>
+</div>
+<div class="w-full md:w-auto">
+<span class="material-symbols-outlined text-4xl text-outline group-hover:text-primary transition-colors">auto_stories</span>
+</div>
+</div>
+<!-- Module 3 -->
+<div class="group bg-surface-container-low hover:bg-surface-container-lowest transition-all duration-300 p-8 md:p-12 rounded-xl flex flex-col md:flex-row gap-8 items-center cursor-default">
+<span class="text-6xl font-headline font-black text-outline/20 group-hover:text-primary/20 transition-colors">03</span>
+<div class="flex-1">
+<h3 class="text-2xl md:text-3xl font-headline font-bold mb-2">Editing Magic: Монтаж и Цвет</h3>
+<p class="text-on-surface-variant">Саунд-дизайн, цветокоррекция и динамичный монтаж в Premiere/DaVinci.</p>
+</div>
+<div class="w-full md:w-auto">
+<span class="material-symbols-outlined text-4xl text-outline group-hover:text-primary transition-colors">movie_edit</span>
+</div>
+</div>
+<!-- Module 4 -->
+<div class="group bg-surface-container-low hover:bg-surface-container-lowest transition-all duration-300 p-8 md:p-12 rounded-xl flex flex-col md:flex-row gap-8 items-center cursor-default">
+<span class="text-6xl font-headline font-black text-outline/20 group-hover:text-primary/20 transition-colors">04</span>
+<div class="flex-1">
+<h3 class="text-2xl md:text-3xl font-headline font-bold mb-2">Clients &amp; Business: Деньги</h3>
+<p class="text-on-surface-variant">Поиск заказов, упаковка портфолио и работа с брендами.</p>
+</div>
+<div class="w-full md:w-auto">
+<span class="material-symbols-outlined text-4xl text-outline group-hover:text-primary transition-colors">payments</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Pricing -->
+<section class="py-32 bg-surface-container-high" id="pricing">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-20">
+<h2 class="text-4xl md:text-6xl font-headline font-extrabold tracking-tight mb-4">Выбери свой формат</h2>
+<p class="text-on-surface-variant text-lg">Инвестируй в свои навыки сегодня.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch max-w-5xl mx-auto">
+<!-- Online Tier -->
+<div class="bg-surface-container-lowest p-10 rounded-xl border border-outline-variant/20 flex flex-col shadow-sm">
+<h3 class="text-2xl font-headline font-bold mb-2">Онлайн</h3>
+<p class="text-on-surface-variant text-sm mb-8">Для самостоятельного обучения из любой точки мира</p>
+<div class="text-5xl font-headline font-black mb-2">250,000</div>
+<p class="text-outline font-headline font-bold mb-8 uppercase tracking-widest text-sm">тенге</p>
+<ul class="space-y-4 mb-12 flex-1">
+<li class="flex items-center gap-3 text-sm"><span class="material-symbols-outlined text-primary text-xl">check_circle</span> Все видеолекции в записи</li>
+<li class="flex items-center gap-3 text-sm"><span class="material-symbols-outlined text-primary text-xl">check_circle</span> Доступ к материалам на 6 месяцев</li>
+<li class="flex items-center gap-3 text-sm"><span class="material-symbols-outlined text-primary text-xl">check_circle</span> Общий чат студентов</li>
+<li class="flex items-center gap-3 text-sm"><span class="material-symbols-outlined text-primary text-xl">check_circle</span> Сертификат об окончании</li>
+</ul>
+<button class="w-full py-4 rounded-full border border-primary text-primary font-headline font-bold hover:bg-primary/5 transition-colors">Выбрать онлайн</button>
+</div>
+<!-- Offline Tier -->
+<div class="bg-primary p-10 rounded-xl shadow-2xl flex flex-col relative transform hover:scale-[1.02] transition-transform duration-300 z-10 text-on-primary">
+<div class="absolute top-0 right-10 -translate-y-1/2 bg-surface text-primary px-4 py-1 rounded-full text-xs font-bold font-headline uppercase tracking-wider shadow-md">Личное присутствие</div>
+<h3 class="text-2xl font-headline font-bold mb-2">Офлайн</h3>
+<p class="text-on-primary-container/70 text-sm mb-8">Максимальное погружение с обратной связью</p>
+<div class="text-5xl font-headline font-black mb-2">400,000</div>
+<p class="text-on-primary-container/70 font-headline font-bold mb-8 uppercase tracking-widest text-sm">тенге</p>
+<ul class="space-y-4 mb-12 flex-1">
+<li class="flex items-center gap-3 text-sm"><span class="material-symbols-outlined text-on-primary text-xl">check_circle</span> Живые встречи и практика</li>
+<li class="flex items-center gap-3 text-sm"><span class="material-symbols-outlined text-on-primary text-xl">check_circle</span> Разбор ваших работ лично Lee Melon</li>
+<li class="flex items-center gap-3 text-sm"><span class="material-symbols-outlined text-on-primary text-xl">check_circle</span> Доступ к студийному оборудованию</li>
+<li class="flex items-center gap-3 text-sm"><span class="material-symbols-outlined text-on-primary text-xl">check_circle</span> Помощь в трудоустройстве</li>
+</ul>
+<button class="w-full py-4 rounded-full bg-on-primary text-primary font-headline font-bold hover:bg-surface-container-lowest transition-colors shadow-lg">Занять место</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Social Proof -->
+<section class="py-32 bg-surface" id="results">
+<div class="max-w-7xl mx-auto px-8">
+<h2 class="text-4xl md:text-5xl font-headline font-extrabold tracking-tight mb-16 text-center">Работы наших студентов</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Project 1 -->
+<div class="group relative aspect-video rounded-xl overflow-hidden bg-surface-container cursor-pointer">
+<img alt="Student Work" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="dynamic travel cinematic video still of a person walking through a misty pine forest" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZ2OBg6OYlmvTDt2twhKIbFstGDXRdNGQoK6IeGTkVxdjxy8anxWlX2a5Jm9qYwB25RVmm-Mth26h80i4oIzVxGi87R4q7mf_xQWwzh7X5Du90Gpu5U5xV4stD3nkCm5N2lJaIIilIcEUzOl7zfvezRPVUFeHahEsyKpCZuwqMDdIjgqfB70PsHepF_WTjXBylPeZEOXH8tFE60alL3Rp5b4g9iPZVhcf27xxLoh-orWV_Ovx82rqQ23tsKrWMV5dq5Kv9f47X5SI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-6 opacity-0 group-hover:opacity-100 transition-opacity">
+<p class="text-white font-headline font-bold">Nature Doc Series</p>
+<p class="text-white/60 text-xs">by Alex Rivers</p>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="group relative aspect-video rounded-xl overflow-hidden bg-surface-container cursor-pointer">
+<img alt="Student Work" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="urban fashion film still with neon city lights and motion blur effect" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIkbxOfGsOSAoVDR73mXTLIyhezo278L-zWgllC6F9QoSkWUJ9gr9x96lCiaC9WM6HBhmY8dbVh0iVrmUpqvcgITloSZOxHTUn9jcCq0sZvFASow0AKtdYBj0Mz2GUKswl7UWwKEdF7XOR6ZF61IytDRi719GCaIZVZ33jBH3g0dBDfBoNKQ4ZxnuC5wv07v9Y3n-NbetPnEsSDMC5bqlQMFKa4eRuQL0bRHGgNccny9c74HXyG6yk8n8hI6p7alL8QbcbGyCbN1A"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-6 opacity-0 group-hover:opacity-100 transition-opacity">
+<p class="text-white font-headline font-bold">Urban Fashion Reel</p>
+<p class="text-white/60 text-xs">by Sarah J.</p>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="group relative aspect-video rounded-xl overflow-hidden bg-surface-container cursor-pointer">
+<img alt="Student Work" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="close up shot of a high end professional camera lens reflecting studio lights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2TdrqvJaDauVBrw6dSOyLwTWKl_ZdylMOaSHdcYurUkvIcvxlxpNc3OqWXEVQ8Fq_uNxDwuTrdLsGd1v5HG2mK0qO8oUkqrxl8iwtLhMdIoyAE_xJWr2jiuXigVXuGAtj3NbE-iEhvJNdZE9owxWsh8gpX9qGXkjI9iw28XLB0HVNuRK08eJnbrkxGW_22KePAZwHxfbvVwbcbtwJ4jETOwii6cv3zIHeVgG5CJboSeysXRg9sMONn7bzVXgn8ivMV8rfzF3UYCQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-6 opacity-0 group-hover:opacity-100 transition-opacity">
+<p class="text-white font-headline font-bold">Tech Commercial</p>
+<p class="text-white/60 text-xs">by Mike Volt</p>
+</div>
+</div>
+</div>
+<!-- Testimonial -->
+<div class="mt-24 max-w-4xl mx-auto">
+<div class="bg-surface-container-low p-12 rounded-2xl relative">
+<span class="material-symbols-outlined text-6xl text-primary/10 absolute top-8 left-8">format_quote</span>
+<p class="text-2xl font-body italic text-on-surface leading-relaxed mb-8 relative z-10">
+                        "Этот курс изменил мое видение за эти 1.5 месяца. Я перестал просто 'нажимать на кнопку' и начал понимать, как свет и звук создают историю. После модуля про бизнес я нашел свой первый крупный контракт!"
+                    </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-fixed overflow-hidden">
+<img alt="Student" data-alt="portrait of a satisfied male student in casual wear" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9odwyws9amNcpSqY6IBr6fmoC635-2pwFYIWtoZeuM1Jp58MLlY6W3PLa09SI_gcWVgBc8hc-yORgsE4Krw5Cba2GS3C1A94s7CAV79HeQtEabYKoStuez0vPuDavOsD3J6fO751tNboze8aohiots5W-jgYQTgCDbIZ_AZK7pQ54ky2u86Pj2BPS2WOyz9iq3APuypAOhs9PThIo_5W1wz_u6KWMhkczpGFc9oreRjG6iMvHMqChFrKw07jakoeezymmKhCQPpo"/>
+</div>
+<div>
+<p class="font-headline font-bold">Дмитрий Соколов</p>
+<p class="text-xs text-outline uppercase tracking-wider">Выпускник курса</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-slate-50 dark:bg-slate-900 w-full py-12 px-8">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6 max-w-7xl mx-auto">
+<div class="logo-container">
+<img alt="HISTUDY.ME" class="logo-clip" src="https://lh3.googleusercontent.com/aida/ADBb0ugluy2c9KsWGrMxBU8zpUaUaTPobHnUZu9Vu3YHRBVU2ms--geR_DBBA5WGtdnkkEGTkxOfgWErpcMX-CvR9ovN3Kmwggi8xJnsOHnxsDQgPoogC0-Xxcs2PKtaaEgXrf6m634QvzRgx_JbSlLt3JjZoqh2C6EVR5Fxlqr1OZ2NZP9NjzNXFPX3zA5ppaCSZvpxgjlTIK4owxJnHeotB35_LG5LE9uEKUK9CeByJRMAkD2BbizF0GH29W6tkSCAOmOpDqeNdh5WsQ"/>
+</div>
+<div class="flex flex-wrap justify-center gap-6 font-inter text-xs tracking-wide uppercase font-medium">
+<a class="text-slate-500 hover:text-primary hover:underline underline-offset-4" href="#">Privacy Policy</a>
+<a class="text-slate-500 hover:text-primary hover:underline underline-offset-4" href="#">Terms of Service</a>
+<a class="text-slate-500 hover:text-primary hover:underline underline-offset-4" href="#">Instructor Login</a>
+<a class="text-slate-500 hover:text-primary hover:underline underline-offset-4" href="#">Support</a>
+</div>
+<div class="text-slate-500 font-inter text-xs tracking-wide uppercase font-medium">
+                © 2024 HISTUDY.ME. Directed by Lee Melon.
+            </div>
+</div>
+</footer>
+</body></html>
