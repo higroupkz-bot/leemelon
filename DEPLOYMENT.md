@@ -2,25 +2,38 @@
 
 ## Как развернуть на Vercel
 
-### Вариант 1: Автоматическое развертывание (Рекомендуется)
+### Вариант 1: Через Vercel Dashboard (БЫСТРО И ПРОСТО)
 
-1. Перейдите на https://vercel.com
-2. Нажмите "New Project" → "Import Git Repository"
-3. Выберите репозиторий `higroupkz-bot/leemelon`
-4. Настройки развертывания:
-   - **Framework Preset**: Static Site
+1. **Откройте** https://vercel.com/new
+2. **Нажмите** "Import Git Repository"
+3. **Авторизуйтесь** с GitHub аккаунтом
+4. **Найдите и выберите** репозиторий `higroupkz-bot/leemelon`
+5. **Настройки проекта** (оставить по умолчанию):
+   - **Framework Preset**: None (или Static Site)
    - **Root Directory**: ./
-   - **Build Command**: (оставить пусто)
-   - **Output Directory**: . (текущая директория)
-5. Нажмите "Deploy"
+   - **Build Command**: оставить пусто
+   - **Install Command**: оставить пусто
+   - **Output Directory**: оставить пусто
 
-Vercel автоматически создаст URL вида: `leemelon.vercel.app`
+6. **Нажмите** "Deploy"
+
+✅ **Готово!** Vercel создаст URL: **`leemelon.vercel.app`**
+
+**Каждый `git push` будет автоматически деплоиться!**
+
+---
 
 ### Вариант 2: Через Vercel CLI (если установлен Node.js)
 
 ```bash
+# Установить Vercel CLI
 npm i -g vercel
-vercel
+
+# Перейти в папку проекта
+cd "/Users/dastan/Desktop/leemelon курс"
+
+# Развернуть
+vercel --prod
 ```
 
 Затем следуйте инструкциям в терминале.
