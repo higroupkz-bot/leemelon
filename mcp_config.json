@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "StitchMCP": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://stitch.googleapis.com/mcp",
+        "--header",
+        "X-Goog-Api-Key: ${GOOG_API_KEY}"
+      ]
+    }
+  },
+  "skills": {
+    "stitch-skills": {
+      "source": "google-labs-code/stitch-skills",
+      "enabled": [
+        "stitch-design",
+        "stitch-loop",
+        "design-md",
+        "enhance-prompt",
+        "react-components",
+        "remotion",
+        "shadcn-ui"
+      ]
+    }
+  }
+}
